@@ -8,7 +8,7 @@
 
 ### Ejemplos con tipos de datos
 
-* var variableNumerica = 10; 
+* var variableEnteroPositivo = 10; 
 * var variableBooleanaFalso = false;
 * var variableBooleanaVerdadero = true;
 * var variableDeTexto = 'Bienvenido a Spotify';
