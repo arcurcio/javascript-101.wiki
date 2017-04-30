@@ -15,5 +15,5 @@
 
 ## Aplicación 
 
-[Ejercicio #2](https://github.com/arcurcio/javascript-101/blob/master/ejercicios/ej2.md)
-[Ejercicio #3](https://github.com/arcurcio/javascript-101/blob/master/ejercicios/ej3.md)
+* [Ejercicio #2](https://github.com/arcurcio/javascript-101/blob/master/ejercicios/ej2.md)
+* [Ejercicio #3](https://github.com/arcurcio/javascript-101/blob/master/ejercicios/ej3.md)
