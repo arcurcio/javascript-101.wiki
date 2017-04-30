@@ -1,16 +1,20 @@
 ## Cómo declaramos objetos y sus propiedades
 
+```
 var objeto = {
     clave: valor 
 };
+```
 
 ## Cómo asignamos valores
 
+```
 var miObjeto = {
     nombre: 'Roberto',
     edad: 45,
     casado: false
 };
+```
 
 ## Aplicación 
 
