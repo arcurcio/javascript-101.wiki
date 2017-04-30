@@ -4,6 +4,7 @@
 
 ## Cómo asignamos valores
 
-- var variableNumerica = 10; 
-- var variableBooleana = false;
-- var variableDeTexto = 'Bienvenido a Spotify';
+- var variabeDeEjemplo = valor;
+-- var variableNumerica = 10; 
+-- var variableBooleana = false;
+-- var variableDeTexto = 'Bienvenido a Spotify';
