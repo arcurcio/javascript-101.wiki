@@ -7,5 +7,5 @@
   * [Lógicos](https://github.com/arcurcio/javascript-101/wiki/L%C3%B3gicos)
 * [05. Estructuras de](https://github.com/arcurcio/javascript-101/wiki/Estructuras)
   * [Control](https://github.com/arcurcio/javascript-101/wiki/Control)
-  * [Control Múltiples](https://github.com/arcurcio/javascript-101/wiki/De-Control-Múltiples)
-  * [Repetición](https://github.com/arcurcio/javascript-101/wiki/De-Repetición)
+  * [Control Múltiples](https://github.com/arcurcio/javascript-101/wiki/Control-Múltiples)
+  * [Repetición](https://github.com/arcurcio/javascript-101/wiki/Repetición)
