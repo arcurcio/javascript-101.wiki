@@ -41,7 +41,25 @@ if (condición){
 [[https://github.com/arcurcio/javascript-101/blob/wiki/im%C3%A1genes/ejecuci%C3%B3nCondicionalIfElse.png]]
 
 
+## if ... else if... else
 
+A diferencia del anterior, éste tipo de estructura de control maneja tanto el caso `true / verdadero`, como también, el `false / falso`. La palabra clave `else` puede ser usada junto con `if`, para crear dos rutas de ejecución separadas y alternativas.
+
+```
+if (condición){
+ /*
+  * Código que se ejecutará si la condición es true / verdadera
+ */
+}else if(condición){
+ /*
+  * Código que se ejecutará si la condición es true / verdadera
+ */
+}else{
+ /*
+  * Código que se ejecutará si la condición es false / falsa
+ */
+}
+``` 
 
 [[https://github.com/arcurcio/javascript-101/blob/wiki/im%C3%A1genes/ejecuci%C3%B3nCondicionalIf_ElseIf_Else.png]]
 
