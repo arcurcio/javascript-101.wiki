@@ -5,3 +5,7 @@
   * [Aritméticos y de Asignación](https://github.com/arcurcio/javascript-101/wiki/Aritm%C3%A9ticos-y-de-Asignaci%C3%B3n)
   * [Comparación simple y estricta](https://github.com/arcurcio/javascript-101/wiki/Comparaci%C3%B3n-simple-y-estricta)
   * [Lógicos](https://github.com/arcurcio/javascript-101/wiki/L%C3%B3gicos)
+* [05. Estructuras de](https://github.com/arcurcio/javascript-101/wiki/Estructuras)
+  * [Control](https://github.com/arcurcio/javascript-101/wiki/De-Control)
+  * [Control Múltiples](https://github.com/arcurcio/javascript-101/wiki/De-Control-Múltiples)
+  * [Repetición](https://github.com/arcurcio/javascript-101/wiki/De-Repetición)
