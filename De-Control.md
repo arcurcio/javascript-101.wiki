@@ -43,7 +43,7 @@ if (condición){
 
 ## if ... else if... else
 
-A diferencia del anterior, éste tipo de estructura de control maneja tanto el caso `true / verdadero`, como también, el `false / falso`. La palabra clave `else` puede ser usada junto con `if`, para crear dos rutas de ejecución separadas y alternativas.
+Cuando tenemos más de dos caminos a escoger, se pueden encadenar varios pares de `if / else`.
 
 ```
 if (condición){
